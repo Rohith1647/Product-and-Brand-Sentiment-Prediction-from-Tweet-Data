@@ -1,0 +1,8 @@
+{
+  "best_model": "LogisticRegression",
+  "n_train": 11712,
+  "n_test": 2928,
+  "dup_ids": 155,
+  "dup_text": 213,
+  "min_support": 30
+}

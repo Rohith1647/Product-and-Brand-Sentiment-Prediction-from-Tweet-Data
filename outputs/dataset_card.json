@@ -1,0 +1,25 @@
+{
+  "dataset_name": "Twitter US Airline Sentiment (D2, preferred core)",
+  "source": "Crowdflower / Kaggle (crowdflower/twitter-airline-sentiment)",
+  "rows": 14640,
+  "label_distribution": {
+    "negative": 9178,
+    "neutral": 3099,
+    "positive": 2363
+  },
+  "duplicate_tweet_ids": 155,
+  "duplicate_texts": 213,
+  "license_note": "CC BY-NC-SA 4.0 (as shown on dataset page); classroom/non-commercial use",
+  "domain": "English-language tweets about 6 US airlines, Feb 2015",
+  "excluded_fields": [
+    "airline_sentiment_confidence",
+    "negativereason",
+    "negativereason_confidence",
+    "airline_sentiment_gold",
+    "name",
+    "negativereason_gold",
+    "tweet_coord",
+    "tweet_location",
+    "user_timezone"
+  ]
+}
